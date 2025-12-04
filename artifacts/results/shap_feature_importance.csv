@@ -1,0 +1,35 @@
+feature,importance
+RR (mm)_roll_mean_3d,4.9410157
+RR (mm)_lag_1,1.461978
+RH_AVG (%)_lag_1,1.2088819
+RR (mm)_roll_std_3d,0.89264864
+RH_AVG (%),0.8426417
+RH_AVG (%)_lag_3,0.8110028
+SS (jam),0.35898444
+TN (°C),0.3246416
+RH_AVG (%)_roll_mean_7d,0.28687605
+TAVG (°C)_roll_mean_7d,0.273071
+TAVG (°C)_lag_1,0.24968767
+TAVG (°C),0.21685956
+RR (mm)_lag_3,0.21228905
+TAVG (°C)_roll_std_7d,0.18404791
+hari_dalam_minggu,0.1666966
+TAVG (°C)_roll_std_14d,0.16001903
+RR (mm)_roll_mean_7d,0.1599945
+TAVG (°C)_lag_3,0.14427996
+RR (mm)_lag_7,0.13070334
+FF_AVG (m/s),0.12020936
+RR (mm)_roll_mean_14d,0.116802886
+RR (mm)_roll_std_7d,0.11063852
+TX (°C),0.10035597
+DDD_X (°),0.099107854
+TAVG (°C)_roll_mean_14d,0.09654904
+RH_AVG (%)_roll_std_7d,0.08819949
+hari_dalam_tahun_cos,0.07939379
+RR (mm)_roll_std_14d,0.07572528
+hari_dalam_tahun_sin,0.073129684
+FF_X (m/s),0.056638137
+bulan_cos,0.033506867
+FF_AVG (m/s)_lag_1,0.030485094
+kuartal,0.025579257
+bulan_sin,0.01381749

@@ -1,0 +1,25 @@
+
+╔══════════════════════════════════════════════════════════════════════╗
+║  RINGKASAN AKHIR: XGBoost + SHAP untuk Curah Hujan Bandung (2020–24) ║
+╚══════════════════════════════════════════════════════════════════════╝
+
+Dataset:
+ - Samples: 1817
+ - Train/Test: 1453/364
+ - Features: 34
+ - Period: 2020-01-08 to 2024-12-31
+ - Zero rainfall: 47.99%
+
+Best model: XGBoost (Tuned)
+ - RMSE: 6.1444
+ - MAE : 3.2907
+ - R²  : 0.6848
+ - Improvement vs Baseline: 4.21%
+
+CV (5-fold):
+ - Mean RMSE: 7.6395 (±1.7788)
+
+Uncertainty (absolute error CI):
+ - 95% CI: ±15.77 mm
+
+Artifacts: lihat folder ./artifacts/

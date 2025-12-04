@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "title": "Prediksi Curah Hujan Pemicu Banjir (Bandung) - XGBoost + SHAP",
+    "location": "Kota Bandung, Jawa Barat",
+    "date_created": "2025-12-04 06:13:28",
+    "data_period": "2020-01-08 to 2024-12-31"
+  },
+  "dataset_info": {
+    "total_samples": 1817,
+    "train_samples": 1453,
+    "test_samples": 364,
+    "n_features": 34,
+    "target_variable": "RR (mm)",
+    "zero_rainfall_pct": 47.99119427627958
+  },
+  "best_model": {
+    "name": "XGBoost (Tuned)",
+    "rmse": 6.14437065218999,
+    "mae": 3.290662825497118,
+    "r2": 0.6847572874687524,
+    "improvement_over_baseline_pct": 4.208083665675775
+  },
+  "cross_validation": {
+    "mean_rmse": 7.6395085686791955,
+    "std_rmse": 1.7787824778781987,
+    "n_folds": 5
+  },
+  "uncertainty": {
+    "CI_50": 0.9197051644325256,
+    "CI_68": 2.6057158584594746,
+    "CI_90": 9.807337093353267,
+    "CI_95": 15.765792522430369,
+    "mean_error": 0.18408996833240165,
+    "std_error": 6.150065999018601
+  },
+  "feature_engineering": {
+    "lag_features": 8,
+    "rolling_features": 12,
+    "cyclical_features": 4,
+    "temporal_features": 4
+  },
+  "artifacts_saved": [
+    "artifacts/models/xgb_tuned.joblib",
+    "artifacts/models/baseline_lr.joblib",
+    "artifacts/scaler_X.pkl",
+    "artifacts/results/shap_values.pkl",
+    "artifacts/results/shap_feature_importance.csv",
+    "artifacts/results/cv_scores.csv",
+    "artifacts/results/rainy_day_scores.csv",
+    "artifacts/results/monthly_performance.csv",
+    "artifacts/results/uncertainty_metrics.json",
+    "artifacts/figures/*.png"
+  ]
+}
